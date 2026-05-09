@@ -1,20 +1,41 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# Arabesque Restaurant
 
-# Run and deploy your AI Studio app
+A premium, modern, mobile-first high-converting restaurant website designed specifically for Egyptian and Arabic customers. It features a luxurious aesthetic, fast performance, and an elegant dark theme.
 
-This contains everything you need to run your app locally.
+## Features
 
-View your app in AI Studio: https://ai.studio/apps/e7a390d4-465b-4f90-b091-6a62df29491b
+- **Modern Arabic UI**: RTL-first design tailored for Arabic-speaking users with bilingual support (Arabic/English).
+- **Elegant Dark Theme**: A luxurious color palette featuring deep charcoal, warm beige, and gold accents.
+- **Responsive Layout**: Mobile-first approach ensuring a premium experience on all devices, with a dedicated mobile navigation bar.
+- **Cinematic Visuals**: High-quality food photography layout and smooth animations powered by Framer Motion.
+- **Interactive Menu**: Filterable and beautifully presented menu items.
+- **Reservation System**: A sleek form for users to book tables effortlessly.
+- **Social Proof**: Customer reviews and testimonials showcased elegantly.
 
-## Run Locally
+## Tech Stack
 
-**Prerequisites:**  Node.js
+- **Framework**: React 19 + Vite
+- **Styling**: Tailwind CSS
+- **Animations**: Framer Motion
+- **Icons**: Lucide React
+- **Language**: TypeScript
 
+## Getting Started
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+1. Clone the repository
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
+3. Run the development server:
+   ```bash
+   npm run dev
+   ```
+4. Build for production:
+   ```bash
+   npm run build
+   ```
+
+## Design Philosophy
+
+The project prioritizes an intentional design with architectural honesty, mood-driven aesthetics, and purposeful micro-interactions to create a luxury brand feel.
